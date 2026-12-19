@@ -1,240 +1,270 @@
-# JOABB SIMSON
+\<!--
+&#x20; JOABB SIMSON — CREATIVE TECHNOLOGIST
+&#x20; GitHub Profile README
+&#x20; Visual direction: Experimental / Monochrome / Digital Brutalism
+\-->
 
-### Creative Technologist · Developer · Designer · Builder
+\<p align="center">
+&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=240&text=JOABB%20SIMSON&fontSize=65&fontColor=ffffff&stroke=ffffff&strokeWidth=1&animation=twinkling&fontAlignY=45&desc=CREATIVE%20TECHNOLOGIST%20%2F%20DEVELOPER%20%2F%20DESIGNER&descSize=13&descAlignY=65&color=0:050505,100:202020](https://capsule-render.vercel.app/api?type=venom\&height=240\&text=JOABB%20SIMSON\&fontSize=65\&fontColor=ffffff\&stroke=ffffff\&strokeWidth=1\&animation=twinkling\&fontAlignY=45\&desc=CREATIVE%20TECHNOLOGIST%20%2F%20DEVELOPER%20%2F%20DESIGNER\&descSize=13\&descAlignY=65\&color=0:050505,100:202020)" />
+\</p>
 
-<p align="center">
-  <a href="https://www.joabbsimson.com">
-    <img src="https://img.shields.io/badge/PORTFOLIO-joabbsimson.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/joabb-simson/">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-111111?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/joabbsimson">
-    <img src="https://img.shields.io/badge/GITHUB-EXPLORE-111111?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2500&pause=700&color=FFFFFF&center=true&vCenter=true&width=650&height=40&lines=DESIGNING+WHAT+DOESN](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=15\&duration=2500\&pause=700\&color=FFFFFF\&center=true\&vCenter=true\&width=650\&height=40\&lines=DESIGNING+WHAT+DOESN)'T+EXIST.;BUILDING+WHAT+DOESN'T+EXIST.;EXPERIMENTING+BEYOND+THE+OBVIOUS.;CODE+IS+A+CREATIVE+MEDIUM." />
+\</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=8B9BB4&center=true&vCenter=true&width=600&lines=I+turn+ideas+into+experiences.;I+build%2C+design+and+experiment.;Curiosity+is+my+operating+system.;Always+building+something." />
-</p>
+\<p align="center">
+&#x20; \<a href="[https://www.joabbsimson.com](https://www.joabbsimson.com)">WEBSITE\</a>
+&#x20; \&nbsp; / \&nbsp;
+&#x20; \<a href="[https://www.linkedin.com/in/joabb-simson/](https://www.linkedin.com/in/joabb-simson/)">LINKEDIN\</a>
+&#x20; \&nbsp; / \&nbsp;
+&#x20; \<a href="[https://github.com/joabbsimson](https://github.com/joabbsimson)">GITHUB\</a>
+\</p>
 
----
-
-> **I don't just want to understand technology. I want to create things with it.**
-
-I'm Joabb Simson — an Electronics and Communication Engineering student, developer, designer and creative technologist interested in the intersection of **software, artificial intelligence, design and entrepreneurship.**
-
-I like exploring how things work, questioning how they could work better, and turning interesting ideas into actual products.
-
-Sometimes it's code. Sometimes it's design. Sometimes it's an experiment that probably shouldn't have worked.
-
-**The goal is always to build something meaningful.**
-
----
-
-## 01 / THE EXPLORATION
-
-*Things I'm learning, experimenting with and getting better at.*
-
-| Domain | Current Focus |
-|:---|:---|
-| `01` Full-Stack Development | Building functional products |
-| `02` Artificial Intelligence | Generative AI & AI-powered experiences |
-| `03` Creative Technology | Design meets engineering |
-| `04` Cybersecurity | Understanding systems & security |
-| `05` Entrepreneurship | Ideas, products & execution |
-| `06` 3D & Digital Art | Blender, visualization & experimentation |
+\<br/>
 
 ```text
-CURRENT MINDSET
+SYSTEM.IDENTITY
 
-    LEARN       ██████████  ALWAYS
-    BUILD       ████████░░  ACTIVE
-    EXPERIMENT  ████████░░  ACTIVE
-    CREATE      ███████░░░  EVOLVING
-    REPEAT      ∞
+  NAME       : JOABB SIMSON
+  ROLE       : CREATIVE TECHNOLOGIST
+  DISCIPLINE : ENGINEERING × DESIGN × CODE
+  LOCATION   : INDIA
+
+  STATUS     : ALWAYS EXPLORING
+  CURIOSITY  : UNBOUNDED
+  MODE       : BUILDING
 ```
 
 ---
 
-## 02 / THE TOOLBOX
+\<h2 align="center">01 — A DIFFERENT WAY OF THINKING.\</h2>
 
-*My tools are constantly evolving. These are some of the technologies I work with and explore.*
+\<p align="center">
+&#x20; \<i>Technology is my medium. Curiosity is my starting point.\</i>
+\</p>
 
-**LANGUAGES**
+I'm Joabb Simson, an Electronics and Communication Engineering student exploring the intersection of technology, creativity and entrepreneurship.
 
-`HTML` `CSS` `JavaScript` `Python`
+I don't like keeping things inside one box.
 
-**WEB & APPLICATION DEVELOPMENT**
+I write code, experiment with AI, design digital experiences, explore visual storytelling and build things that turn ideas into reality.
 
-`React` `Node.js` `Flutter` `Firebase` `Supabase` `Vercel`
+I'm interested in both sides of the process:
 
-**AI & EXPERIMENTATION**
+**How things work. And how things could be.**
 
-`ChatGPT` `Generative AI` `AI-assisted Development` `Vibe Coding`
+My approach is simple:
 
-**DESIGN & CREATIVE TOOLS**
-
-`Canva` `Blender` `CapCut` `DaVinci Resolve`
-
-**DEVELOPER WORKFLOW**
-
-`Git` `GitHub` `Cursor` `LeetCode` `Resend` `Cloudflare`
+> Think beyond the interface. Understand the system. Create the experience.
 
 ---
 
-## 03 / THINGS I BUILD
+\<h2 align="center">02 — THE CREATIVE TECHNOLOGY MAP.\</h2>
 
-I enjoy working across different layers of technology.
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,python,react,nodejs,flutter,firebase,supabase,git,github,vercel,blender&theme=dark&perline=7](https://skillicons.dev/icons?i=html,css,js,python,react,nodejs,flutter,firebase,supabase,git,github,vercel,blender\&theme=dark\&perline=7)" />
+\</p>
+
+\<p align="center">
+&#x20; \<sub>THE TOOLS ARE DIFFERENT. THE CURIOSITY IS THE SAME.\</sub>
+\</p>
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+**01 / SOFTWARE**
+
+- Full-Stack Development
+- Web Applications
+- Mobile Applications
+- Backend Systems
+- Product Prototyping
+
+\</td>
+\<td width="50%" valign="top">
+
+**02 / INTELLIGENCE**
+
+- Generative AI
+- AI-powered Products
+- AI-assisted Development
+- Automation
+- Emerging Technologies
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+**03 / VISUAL COMPUTING**
+
+- Digital Design
+- Creative Coding
+- 3D & Blender
+- Photography
+- Videography & Editing
+
+\</td>
+\<td width="50%" valign="top">
+
+**04 / SYSTEMS & BUSINESS**
+
+- Cybersecurity
+- Entrepreneurship
+- Product Thinking
+- Digital Experiences
+- Business Solutions
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+\<h2 align="center">03 — CURRENTLY IN THE LAB.\</h2>
+
+\<p align="center">
+&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=111111&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=111111\&height=2\&section=header)" />
+\</p>
 
 ```text
-01  WEB                  Interfaces & digital experiences
-02  MOBILE               Applications & connected systems
-03  ARTIFICIAL INTELLIGENCE
-                         AI-powered tools & experiments
-04  CREATIVE TECHNOLOGY  Design-driven digital products
-05  PROTOTYPING          Ideas turned into working concepts
-06  BUSINESS TECHNOLOGY  Websites, applications & software
+EXPERIMENT.LOG
+
+[01] FULL-STACK DEVELOPMENT   ████████░░
+[02] GENERATIVE AI            ████████░░
+[03] CREATIVE TECHNOLOGY      ███████░░░
+[04] CYBERSECURITY            █████░░░░░
+[05] ENTREPRENEURSHIP         ██████░░░░
+[06] 3D / BLENDER             ████░░░░░░
+
+PROCESS: LEARN → EXPERIMENT → BUILD → REPEAT
 ```
 
-Not everything starts with a roadmap.
-
-Some of my favourite ideas start with:
-
-*"Wait. What if we actually built this?"*
+My interests are constantly evolving. I'm less interested in collecting technologies and more interested in understanding what I can create with them.
 
 ---
 
-## 04 / THE WORK
+\<h2 align="center">04 — SELECTED WORLDS.\</h2>
 
 ### DREAM CODE SOLUTIONS
 
+`DESIGN × DEVELOPMENT × BUSINESS`
+
 **Where Ideas Turn into Code.**
 
-Currently working as **Chief Design Officer** at Dream Code Solutions.
+Chief Design Officer at Dream Code Solutions.
 
-Working around:
-
-`Web Development` · `Mobile Applications` · `Custom Software`
-
-Interested in the space where technology, design and business come together.
-
-Because building a good product isn't just about making the code work.
-
-**It's about making the entire experience work.**
-
----
-
-## 05 / THE COMMUNITY
+Working around web development, mobile applications and custom software, with an interest in creating digital products where functionality and experience come together.
 
 ### KAIROS — THE FEW
 
-*Learn. Build. Connect. Execute.*
+`LEARN × BUILD × CONNECT × EXECUTE`
 
-Building KAIROS — The Few, a community shaped around ambitious learners, builders and future entrepreneurs.
-
-Our ecosystem revolves around four pillars:
-
-| PILLAR | FOCUS |
-|:---|:---|
-| KAIROS | Vision & direction |
-| AGORA | Community & networking |
-| LYCEUM | Learning & intellectual growth |
-| FORGE | Building & execution |
-
-Areas of interest:
-
-`Ivy League Aspirations` `Skill Acquisition` `Professional Development` `Entrepreneurship` `Networking`
-
-**A space for people who want to do more than just talk about ideas.**
-
----
-
-## 06 / BEYOND THE SCREEN
-
-Technology is only one part of what I enjoy.
-
-- **Photography** — finding interesting perspectives.
-- **Videography** — visual storytelling and motion.
-- **Design** — making functionality feel beautiful.
-- **Blender** — exploring 3D and digital worlds.
-- **Business** — understanding how ideas become products.
-- **Content Creation** — sharing ideas and experiences.
-- **Self Growth** — constantly learning, improving and evolving.
-
-I enjoy switching between the technical and creative sides of things.
-
----
-
-## 07 / GITHUB ACTIVITY
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=joabbsimson&show_icons=true&hide_border=true&theme=transparent&count_private=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=joabbsimson&hide_border=true&theme=transparent" />
-</p>
-
-<p align="center">
-  <img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=joabbsimson&theme=github-compact&hide_border=true&area=true" />
-</p>
-
-### THE CONTRIBUTION TRAIL
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/joabbsimson/joabbsimson/output/github-contribution-grid-snake.svg" width="100%" />
-</p>
-
----
-
-## 08 / THE BIGGER PICTURE
-
-I'm not trying to become someone who knows a little bit about everything.
-
-I'm working towards becoming someone who can take an idea from **zero to something real.**
-
-My current philosophy:
+Building a community around ambitious learners, future entrepreneurs and people interested in intellectual and professional growth.
 
 ```text
-       CURIOSITY
-           |
-        LEARN
-           |
-        CREATE
-           |
-       EXPERIMENT
-           |
-         BUILD
-           |
-         BREAK
-           |
-        IMPROVE
-           |
-         SHIP
-           |
-           ↻
+KAIROS ECOSYSTEM
+
+       KAIROS
+          |
+    +-----+-----+
+    |     |     |
+  AGORA LYCEUM FORGE
+
+  COMMUNITY
+  LEARNING
+  EXECUTION
 ```
 
-Long-term, I want to build meaningful products, explore ambitious ideas, work with exceptional people and create something that makes a difference.
+A space built around:
+
+- Ivy League aspirations
+- Skill acquisition
+- Professional development
+- Entrepreneurship
+- Networking
 
 ---
 
-## 09 / LET'S CONNECT
+\<h2 align="center">05 — THINGS I BELIEVE IN.\</h2>
 
-Have an interesting idea? Building something? Interested in technology, AI, design or entrepreneurship?
+\<p align="center">
+&#x20; \<samp>
+&#x20;   IDEA → EXPERIMENT → PROTOTYPE → PRODUCT
+&#x20; \</samp>
+\</p>
 
-I'd love to connect.
+I believe the best way to learn something is to build with it.
 
-<p align="center">
-  <a href="https://www.joabbsimson.com"><b>PORTFOLIO ↗</b></a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/joabb-simson/"><b>LINKEDIN ↗</b></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/joabbsimson"><b>GITHUB ↗</b></a>
-</p>
+I believe design is not decoration. It's a way of thinking.
 
-<p align="center">
-  <sub>DESIGNED BY CURIOSITY. BUILT THROUGH EXPERIMENTATION.</sub>
-</p>
+I believe technology should solve real problems, not simply look impressive.
 
-<p align="center">
-  <b>Keep building. Keep questioning. 🚀</b>
-</p>
+And I believe you don't need permission to start exploring an idea.
+
+---
+
+\<h2 align="center">06 — THE GITHUB ARCHIVE.\</h2>
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=joabbsimson&show_icons=true&hide_border=true&theme=transparent&count_private=true&rank_icon=github&title_color=ffffff&text_color=999999&icon_color=ffffff](https://github-readme-stats.vercel.app/api?username=joabbsimson\&show_icons=true\&hide_border=true\&theme=transparent\&count_private=true\&rank_icon=github\&title_color=ffffff\&text_color=999999\&icon_color=ffffff)" />
+&#x20; \<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=joabbsimson&hide_border=true&background=00000000&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=999999&currStreakNum=ffffff&sideNums=ffffff&dates=777777](https://github-readme-streak-stats.herokuapp.com/?user=joabbsimson\&hide_border=true\&background=00000000\&ring=ffffff\&fire=ffffff\&currStreakLabel=ffffff\&sideLabels=999999\&currStreakNum=ffffff\&sideNums=ffffff\&dates=777777)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=joabbsimson&bg_color=00000000&color=aaaaaa&line=ffffff&point=ffffff&area=true&area_color=555555&hide_border=true&custom_title=THE%20BUILDING%20TIMELINE](https://github-readme-activity-graph.vercel.app/graph?username=joabbsimson\&bg_color=00000000\&color=aaaaaa\&line=ffffff\&point=ffffff\&area=true\&area_color=555555\&hide_border=true\&custom_title=THE%20BUILDING%20TIMELINE)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/joabbsimson/joabbsimson/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/joabbsimson/joabbsimson/output/github-contribution-grid-snake.svg)" width="100%" />
+\</p>
+
+---
+
+\<h2 align="center">07 — OUTSIDE THE TERMINAL.\</h2>
+
+```text
+NOT EVERYTHING IS CODE.
+
+CAMERA       → PERSPECTIVE
+DESIGN       → EXPRESSION
+BLENDER      → IMAGINATION
+BUSINESS     → EXECUTION
+TECHNOLOGY   → POSSIBILITY
+LEARNING     → EVERYTHING
+```
+
+I enjoy photography, filmmaking, design, 3D exploration, business and content creation.
+
+Different disciplines. Different perspectives. One creative process.
+
+---
+
+\<h2 align="center">08 — THE LONG GAME.\</h2>
+
+\<p align="center">
+&#x20; \<b>FROM ZERO TO SOMETHING THAT MATTERS.\</b>
+\</p>
+
+I want to become someone capable of taking an idea from its earliest thought to a product that actually works.
+
+To build meaningful products, explore ambitious opportunities, collaborate with exceptional people and create things that outlive the excitement of building them.
+
+I'm not in a hurry to know everything.
+
+I'm here to keep getting better.
+
+---
+
+\<br/>
+
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=THINK+DIFFERENTLY.;BUILD+FEARLESSLY.;MAKE+IT+REAL](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=16\&duration=3000\&pause=1000\&color=FFFFFF\&center=true\&vCenter=true\&width=500\&lines=THINK+DIFFERENTLY.;BUILD+FEARLESSLY.;MAKE+IT+REAL)." /> \</p>
+
+\<p align="center">   \<a href="[https://www.joabbsimson.com](https://www.joabbsimson.com)">     \<img src="[https://img.shields.io/badge/EXPLORE_MY_WORLD-ffffff?style=for-the-badge&labelColor=111111&color=ffffff](https://img.shields.io/badge/EXPLORE_MY_WORLD-ffffff?style=for-the-badge\&labelColor=111111\&color=ffffff)" />   \</a> \</p>
+
+\<p align="center">   \<sub>JOABB SIMSON / 2026\</sub>   \<br/>   \<sub>DESIGNED BY CURIOSITY. ENGINEERED THROUGH EXPERIMENTATION.\</sub> \</p>
+
+\<p align="center">
+&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:202020,100:050505&height=100&section=footer&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:202020,100:050505\&height=100\&section=footer\&animation=twinkling)" />
+\</p>
