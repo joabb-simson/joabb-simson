@@ -1,183 +1,240 @@
-````markdown
-# Hey, I'm Joabb Simson 👋
+# JOABB SIMSON
 
-### 💻 Developer • Designer • Founder • Creator
+### Creative Technologist · Developer · Designer · Builder
 
-> *Building things. Breaking things. Learning everything in between.* 🚀
+<p align="center">
+  <a href="https://www.joabbsimson.com">
+    <img src="https://img.shields.io/badge/PORTFOLIO-joabbsimson.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/joabb-simson/">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-111111?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/joabbsimson">
+    <img src="https://img.shields.io/badge/GITHUB-EXPLORE-111111?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-I'm a tech enthusiast exploring the world of **software, AI, cybersecurity, design, and entrepreneurship**.
-
-I enjoy turning random ideas into real projects, experimenting with new technologies, and figuring out how things work behind the scenes.
-
-Currently focused on becoming better at **building products from idea to execution**.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=8B9BB4&center=true&vCenter=true&width=600&lines=I+turn+ideas+into+experiences.;I+build%2C+design+and+experiment.;Curiosity+is+my+operating+system.;Always+building+something." />
+</p>
 
 ---
 
-## 🧠 Currently Exploring
+> **I don't just want to understand technology. I want to create things with it.**
+
+I'm Joabb Simson — an Electronics and Communication Engineering student, developer, designer and creative technologist interested in the intersection of **software, artificial intelligence, design and entrepreneurship.**
+
+I like exploring how things work, questioning how they could work better, and turning interesting ideas into actual products.
+
+Sometimes it's code. Sometimes it's design. Sometimes it's an experiment that probably shouldn't have worked.
+
+**The goal is always to build something meaningful.**
+
+---
+
+## 01 / THE EXPLORATION
+
+*Things I'm learning, experimenting with and getting better at.*
+
+| Domain | Current Focus |
+|:---|:---|
+| `01` Full-Stack Development | Building functional products |
+| `02` Artificial Intelligence | Generative AI & AI-powered experiences |
+| `03` Creative Technology | Design meets engineering |
+| `04` Cybersecurity | Understanding systems & security |
+| `05` Entrepreneurship | Ideas, products & execution |
+| `06` 3D & Digital Art | Blender, visualization & experimentation |
 
 ```text
-💻 Full-Stack Development    ███████░░░  Building
-🤖 AI & AI Tools              ████████░░  Building
-🎨 Design                     ███████░░░  Creating
-🔐 Cybersecurity              █████░░░░░  Exploring
-🚀 Entrepreneurship           █████░░░░░  Exploring
-🧊 3D / Blender               ████░░░░░░  Learning
-````
+CURRENT MINDSET
 
-> Build first. Figure it out along the way.
+    LEARN       ██████████  ALWAYS
+    BUILD       ████████░░  ACTIVE
+    EXPERIMENT  ████████░░  ACTIVE
+    CREATE      ███████░░░  EVOLVING
+    REPEAT      ∞
+```
 
 ---
 
-## 🛠️ Tech I'm Working With
+## 02 / THE TOOLBOX
 
-*My stack keeps evolving — these are some of the technologies and tools I use while building and experimenting.*
+*My tools are constantly evolving. These are some of the technologies I work with and explore.*
 
-**Languages**
+**LANGUAGES**
 
 `HTML` `CSS` `JavaScript` `Python`
 
-**Development**
+**WEB & APPLICATION DEVELOPMENT**
 
 `React` `Node.js` `Flutter` `Firebase` `Supabase` `Vercel`
 
-**Tools**
-
-`Git` `GitHub` `LeetCode` `Cursor` `Resend` `Cloudflare` `Canva` `CapCut` `DaVinci Resolve` `Blender` `LinkedIn`
-
-**AI**
+**AI & EXPERIMENTATION**
 
 `ChatGPT` `Generative AI` `AI-assisted Development` `Vibe Coding`
 
----
+**DESIGN & CREATIVE TOOLS**
 
-## 🚀 What I'm Building
+`Canva` `Blender` `CapCut` `DaVinci Resolve`
 
-🌐 **Web Applications** — turning ideas into functional products
-📱 **Mobile Applications** — building apps with Flutter
-🤖 **AI Projects** — experimenting with AI-powered experiences
-🎨 **Digital Products** — combining design, code & usability
-💡 **Prototypes** — testing ideas before turning them into bigger projects
-🏢 **Business Solutions** — websites, apps & custom software
-🧪 **Random Experiments** — because that's usually where the fun starts
+**DEVELOPER WORKFLOW**
 
-Some projects are polished.
-
-Some are experiments.
-
-Some probably started with:
-
-> *"okay but what if I actually build this?"* 😭
+`Git` `GitHub` `Cursor` `LeetCode` `Resend` `Cloudflare`
 
 ---
 
-## 🏢 What I'm Working On
+## 03 / THINGS I BUILD
 
-### Dream Code Solutions
+I enjoy working across different layers of technology.
+
+```text
+01  WEB                  Interfaces & digital experiences
+02  MOBILE               Applications & connected systems
+03  ARTIFICIAL INTELLIGENCE
+                         AI-powered tools & experiments
+04  CREATIVE TECHNOLOGY  Design-driven digital products
+05  PROTOTYPING          Ideas turned into working concepts
+06  BUSINESS TECHNOLOGY  Websites, applications & software
+```
+
+Not everything starts with a roadmap.
+
+Some of my favourite ideas start with:
+
+*"Wait. What if we actually built this?"*
+
+---
+
+## 04 / THE WORK
+
+### DREAM CODE SOLUTIONS
 
 **Where Ideas Turn into Code.**
 
-Working as **Chief Design Officer**, contributing around:
+Currently working as **Chief Design Officer** at Dream Code Solutions.
 
-`Web Development` • `Mobile Apps` • `Custom Software`
+Working around:
 
-I enjoy working at the intersection of **technology, design and business** — not just writing code, but figuring out what should actually be built.
+`Web Development` · `Mobile Applications` · `Custom Software`
 
----
+Interested in the space where technology, design and business come together.
 
-## 🏛️ KAIROS — The Few
+Because building a good product isn't just about making the code work.
 
-I'm also building **KAIROS — The Few**, a community focused on:
-
-🎓 Ivy Leagues
-🧠 Skill Acquisition
-💼 Professional Development
-🚀 Entrepreneurship
-🤝 Networking
-
-Built around:
-
-`KAIROS` • `AGORA` • `LYCEUM` • `FORGE`
-
-The idea is simple:
-
-**Learn → Build → Connect → Execute**
+**It's about making the entire experience work.**
 
 ---
 
-## ⚡ Beyond Code
+## 05 / THE COMMUNITY
 
-I'm not just into tech.
+### KAIROS — THE FEW
 
-📸 **Photography** — capturing things differently
-🎥 **Videography & Editing** — visual storytelling
-🎨 **Design** — making things look as good as they work
-🧊 **Blender** — exploring 3D & creative technology
-💼 **Business** — ideas, startups & building things
-🚀 **Entrepreneurship** — exploring ideas and figuring things out
-🎬 **Content Creation** — getting started with sharing ideas and experiences
-🧠 **Self Growth** — constantly learning and improving
+*Learn. Build. Connect. Execute.*
 
----
+Building KAIROS — The Few, a community shaped around ambitious learners, builders and future entrepreneurs.
 
-## 🎯 My Current Goal
+Our ecosystem revolves around four pillars:
 
-**Become someone who can take an idea from zero to something that actually works.**
+| PILLAR | FOCUS |
+|:---|:---|
+| KAIROS | Vision & direction |
+| AGORA | Community & networking |
+| LYCEUM | Learning & intellectual growth |
+| FORGE | Building & execution |
 
-I'm not trying to master everything at once.
+Areas of interest:
 
-I'm focusing on:
+`Ivy League Aspirations` `Skill Acquisition` `Professional Development` `Entrepreneurship` `Networking`
 
-`Learn → Build → Break → Debug → Improve → Ship → Repeat`
+**A space for people who want to do more than just talk about ideas.**
 
 ---
 
-## 📊 GitHub Stats
+## 06 / BEYOND THE SCREEN
+
+Technology is only one part of what I enjoy.
+
+- **Photography** — finding interesting perspectives.
+- **Videography** — visual storytelling and motion.
+- **Design** — making functionality feel beautiful.
+- **Blender** — exploring 3D and digital worlds.
+- **Business** — understanding how ideas become products.
+- **Content Creation** — sharing ideas and experiences.
+- **Self Growth** — constantly learning, improving and evolving.
+
+I enjoy switching between the technical and creative sides of things.
+
+---
+
+## 07 / GITHUB ACTIVITY
 
 <p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=joabbsimson&show_icons=true&hide_border=true&theme=transparent&count_private=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=joabbsimson&hide_border=true&theme=transparent" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=joabbsimson&show_icons=true&hide_border=true&theme=transparent&count_private=true" />
+<p align="center">
+  <img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=joabbsimson&theme=github-compact&hide_border=true&area=true" />
+</p>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=joabbsimson&hide_border=true&theme=transparent" />
+### THE CONTRIBUTION TRAIL
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/joabbsimson/joabbsimson/output/github-contribution-grid-snake.svg" width="100%" />
 </p>
 
 ---
 
-## 🐍 Contribution Journey
+## 08 / THE BIGGER PICTURE
 
-<p align="center">
+I'm not trying to become someone who knows a little bit about everything.
 
-<img src="https://raw.githubusercontent.com/joabbsimson/joabbsimson/output/github-contribution-grid-snake.svg" />
+I'm working towards becoming someone who can take an idea from **zero to something real.**
 
-</p>
+My current philosophy:
 
----
-
-## 🌱 A Little Reminder
-
-> **You don't need to have everything figured out before you start.**
->
-> Have an idea.
-> Build it.
-> Break it.
-> Learn from it.
-> Make it better.
->
-> **That's how you grow.** 🚀
-
----
-
-### 📫 Let's Connect
-
-If you're into **tech, AI, design, startups, or building random things on the internet**, feel free to connect.
-
-**Always open to interesting ideas, projects and collaborations.**
-
----
-
-<div align="center">
-
-### `Keep building. 🚀`
-
-</div>
+```text
+       CURIOSITY
+           |
+        LEARN
+           |
+        CREATE
+           |
+       EXPERIMENT
+           |
+         BUILD
+           |
+         BREAK
+           |
+        IMPROVE
+           |
+         SHIP
+           |
+           ↻
 ```
+
+Long-term, I want to build meaningful products, explore ambitious ideas, work with exceptional people and create something that makes a difference.
+
+---
+
+## 09 / LET'S CONNECT
+
+Have an interesting idea? Building something? Interested in technology, AI, design or entrepreneurship?
+
+I'd love to connect.
+
+<p align="center">
+  <a href="https://www.joabbsimson.com"><b>PORTFOLIO ↗</b></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/joabb-simson/"><b>LINKEDIN ↗</b></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/joabbsimson"><b>GITHUB ↗</b></a>
+</p>
+
+<p align="center">
+  <sub>DESIGNED BY CURIOSITY. BUILT THROUGH EXPERIMENTATION.</sub>
+</p>
+
+<p align="center">
+  <b>Keep building. Keep questioning. 🚀</b>
+</p>
